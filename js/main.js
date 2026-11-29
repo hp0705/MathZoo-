@@ -92,6 +92,7 @@ async function boot() {
     const lang = progress.settings.lang === "ja" ? "ja" : "vi";
     renderTracingStudio(screenEl, {
       lang,
+      settings: progress.settings,
       t,
       onSpeakText: (text) => {
         lastSpoken = { speak: text, text, lang };

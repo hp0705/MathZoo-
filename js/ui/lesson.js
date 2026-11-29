@@ -194,7 +194,7 @@ export function startLessonRunner(container, {
     else if (act.type === "A5") renderA5Split(container, ctx);
     else if (act.type === "A6") renderA6TenFrame(container, ctx);
     else if (act.type === "A7") renderA7Match(container, ctx);
-    else if (act.type === "A8") renderTracing(container, { digit: act.digit ?? 1, lang, t, onComplete: handleComplete, onSpeakText: ctx.onSpeakText });
+    else if (act.type === "A8") renderTracing(container, { digit: act.digit ?? 1, lang, settings, t, onComplete: handleComplete, onSpeakText: ctx.onSpeakText });
     else if (act.type === "A9") renderA9Board(container, ctx);
     else if (act.type === "A10") renderCompareScene(container, ctx);
     else if (act.type === "A11") renderA11Ordinal(container, ctx);

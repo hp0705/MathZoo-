@@ -1,13 +1,16 @@
 import { playCountNote, playTotalChime } from "../audio/sfx.js";
 import { numberToWords } from "../core/number-words.js";
+import { sanitizeName } from "../core/phrases.js";
 
-export function renderTracing(container, { digit = 1, lang = "vi", t, onComplete, onSpeakText }) {
+export function renderTracing(container, { digit = 1, lang = "vi", settings = {}, t, onComplete, onSpeakText }) {
   const isTwoDigit = Number(digit) >= 10;
   const w = isTwoDigit ? 300 : 240;
   const h = 240;
   const fontSize = isTwoDigit ? 128 : 160;
-  const prompt = t("ui.tracePrompt").replace("{n}", String(digit));
-  const promptSpeak = t("ui.tracePrompt").replace("{n}", numberToWords(digit, lang));
+  const dispName = sanitizeName(lang === "ja" ? settings.nameJa : settings.nameVi, lang);
+  const spkName = (lang === "ja" ? settings.speakJa : settings.speakVi)?.trim() || dispName;
+  const prompt = t("ui.tracePrompt").replace("{name}", dispName).replace("{n}", String(digit));
+  const promptSpeak = t("ui.tracePrompt").replace("{name}", spkName).replace("{n}", numberToWords(digit, lang));
   container.innerHTML = `
     <div class="lesson-layout">
       <p class="prompt-text">${prompt}</p>
@@ -62,7 +65,7 @@ export function renderTracing(container, { digit = 1, lang = "vi", t, onComplete
   if (onSpeakText) onSpeakText(promptSpeak);
 }
 
-export function renderTracingStudio(container, { lang = "vi", t, onSpeakText }) {
+export function renderTracingStudio(container, { lang = "vi", settings = {}, t, onSpeakText }) {
   let current = 1;
   const doneSet = new Set();
 
@@ -96,6 +99,7 @@ export function renderTracingStudio(container, { lang = "vi", t, onSpeakText }) 
     renderTracing(host, {
       digit: current,
       lang,
+      settings,
       t,
       onSpeakText,
       onComplete: () => {

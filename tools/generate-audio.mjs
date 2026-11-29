@@ -139,9 +139,10 @@ function collectTexts() {
       }
     }
     if (i18n[lang].ui?.tracePrompt) {
+      const defName = lang === "ja" ? DEFAULT_SETTINGS.nameJa : DEFAULT_SETTINGS.nameVi;
       for (let d = 0; d <= 20; d++) {
-        add(lang, i18n[lang].ui.tracePrompt.replace("{n}", String(d)));
-        add(lang, i18n[lang].ui.tracePrompt.replace("{n}", numberToWords(d, lang)));
+        add(lang, i18n[lang].ui.tracePrompt.replace("{name}", defName).replace("{n}", String(d)));
+        add(lang, i18n[lang].ui.tracePrompt.replace("{name}", defName).replace("{n}", numberToWords(d, lang)));
       }
     }
     for (const v of Object.values(i18n[lang].hint || {})) {
