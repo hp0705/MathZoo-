@@ -1,8 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const EXPECTED_COUNTS = [6, 10, 9, 10, 10, 10, 10, 9, 10];
-const STAGE_LIMITS = { 1: 5, 2: 10, 3: 5, 4: 10, 5: 20, 6: 100, 7: 10, 8: 100, 9: 20 };
+const EXPECTED_COUNTS = [6, 10, 10, 10, 10, 10, 10, 9, 10];
+const STAGE_LIMITS = { 1: 5, 2: 10, 3: 5, 4: 7, 5: 10, 6: 100, 7: 10, 8: 100, 9: 20 };
 
 export function validateAll(rootDir = process.cwd()) {
   const errors = [];
@@ -10,8 +10,8 @@ export function validateAll(rootDir = process.cwd()) {
   const voiceData = JSON.parse(fs.readFileSync(path.join(rootDir, "data/voice-manifest.json"), "utf8"));
 
   const lessons = lessonsData.lessons || [];
-  if (lessons.length !== 84) {
-    errors.push(`Expected 84 lessons, got ${lessons.length}`);
+  if (lessons.length !== 85) {
+    errors.push(`Expected 85 lessons, got ${lessons.length}`);
   }
 
   const byStage = new Map();
@@ -44,8 +44,11 @@ export function validateAll(rootDir = process.cwd()) {
         if (act.max > STAGE_LIMITS[s]) {
           errors.push(`${l.id}: activity max ${act.max} exceeds stage ${s} limit ${STAGE_LIMITS[s]}`);
         }
-        if (s <= 3 && act.showSymbols) {
-          errors.push(`${l.id}: stages 1-3 must have showSymbols false`);
+        if (s <= 2 && act.showSymbols) {
+          errors.push(`${l.id}: stages 1-2 must have showSymbols false`);
+        }
+        if (s >= 3 && s <= 7 && act.type === "A5") {
+          errors.push(`${l.id}: A5 must not be used in stages 3-7`);
         }
         if ((s <= 4 || s >= 8) && act.type === "A10") {
           errors.push(`${l.id}: A10 not allowed in stage ${s}`);
@@ -61,7 +64,7 @@ export function validateAll(rootDir = process.cwd()) {
         }
       }
       if ((s === 6 || s === 7) && l.order % 3 === 0) {
-        const last = l.activities[5];
+        const last = l.activities[l.activities.length - 1];
         if (!last || last.type !== "A10") {
           errors.push(`${l.id}: every 3rd lesson in stages 6-7 must review A10 in last activity`);
         }
@@ -94,5 +97,5 @@ if (import.meta.url === `file://${process.argv[1].replace(/\\/g, "/")}` || proce
     console.error("Validation failed:\n" + errs.join("\n"));
     process.exit(1);
   }
-  console.log("All 82 lessons and voice manifest validated successfully.");
+  console.log("All 85 lessons and voice manifest validated successfully.");
 }

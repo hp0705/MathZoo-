@@ -229,6 +229,7 @@ async function boot() {
       ring.style.transform = "scaleX(0)";
       openParentModal(modalRoot, {
         progress,
+        totalLessons: lessonsData.lessons.length,
         t,
         onUpdate: (nextSettings) => {
           progress.settings = { ...progress.settings, ...nextSettings };

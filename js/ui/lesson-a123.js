@@ -1,4 +1,4 @@
-import { renderObject } from "./artwork.js";
+import { renderObject, renderComparisonSign } from "./artwork.js";
 import { generateProblem } from "../core/problem-gen.js";
 import { numberToWords, countWords } from "../core/number-words.js";
 import { playCountNote, playWrongBoing } from "../audio/sfx.js";
@@ -130,6 +130,7 @@ export function renderA3(container, { stage, max, chapter, lang, t, onComplete, 
       <p class="prompt-text">${prompt}</p>
       <div class="compare-arena">
         <button class="compare-side" id="a3-left" style="cursor:pointer"></button>
+        <div class="a3-eq-slot" id="a3-eq-slot">?</div>
         <button class="compare-side" id="a3-right" style="cursor:pointer"></button>
       </div>
     </div>
@@ -138,10 +139,11 @@ export function renderA3(container, { stage, max, chapter, lang, t, onComplete, 
 
   const leftEl = container.querySelector("#a3-left");
   const rightEl = container.querySelector("#a3-right");
+  const eqSlot = container.querySelector("#a3-eq-slot");
 
   const renderSides = () => {
-    leftEl.innerHTML = `<div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center">${Array.from({ length: leftCount }, () => renderObject(stage, 48)).join("")}</div>`;
-    rightEl.innerHTML = `<div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center">${Array.from({ length: rightCount }, () => renderObject(stage, 48)).join("")}</div>`;
+    leftEl.innerHTML = `<div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center">${Array.from({ length: leftCount }, () => renderObject(stage, 48)).join("")}</div><div class="a3-count">${leftCount}</div>`;
+    rightEl.innerHTML = `<div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center">${Array.from({ length: rightCount }, () => renderObject(stage, 48)).join("")}</div><div class="a3-count">${rightCount}</div>`;
   };
   renderSides();
 
@@ -181,12 +183,16 @@ export function renderA3(container, { stage, max, chapter, lang, t, onComplete, 
           done = true;
           leftEl.disabled = true;
           rightEl.disabled = true;
+          if (eqSlot) {
+            eqSlot.classList.add("is-equal");
+            eqSlot.innerHTML = renderComparisonSign("=", false, 64);
+          }
           const ansSpeech = lang === "ja"
-            ? `${countWords(leftCount, chapter.object.counter, "ja")} ${chapter.object.ja} ですね！`
-            : `${countWords(leftCount, chapter.object.classifier, "vi")} ${chapter.object.vi} đó!`;
-          setTimeout(() => onComplete(true, ansSpeech), 450);
+            ? `${numberToWords(leftCount, "ja")}と ${numberToWords(rightCount, "ja")}は おなじ！おなじ かずに なったね！`
+            : `${numberToWords(leftCount, "vi")} bằng ${numberToWords(rightCount, "vi")}! Hai bên bằng nhau rồi!`;
+          setTimeout(() => onComplete(true, ansSpeech), 550);
         }
-      }, 1000);
+      }, 700);
     });
     el.addEventListener("pointerup", clear);
     el.addEventListener("pointerleave", clear);

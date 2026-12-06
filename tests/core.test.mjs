@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { numberToWords, countWords } from "../js/core/number-words.js";
 import { noteForCount } from "../js/core/counting-notes.js";
-import { generateProblem } from "../js/core/problem-gen.js";
+import { generateProblem, generateEquationChoices, generateOpSignProblem } from "../js/core/problem-gen.js";
 import { gradeLesson, isMastered, nextMode, onWrong } from "../js/core/mastery.js";
 
 test("T1: numberToWords vi", () => {
@@ -60,7 +60,7 @@ test("T4: noteForCount", () => {
   assert.equal(noteForCount(20).bell, true);
 });
 
-test("T5: generateProblem deterministic, ranges, choices, recent guard", () => {
+test("T5: generateProblem deterministic, ranges, 4 anti-shortcut choices, recent guard", () => {
   const p1 = generateProblem({ kind: "add", max: 10, seed: 42 });
   const p2 = generateProblem({ kind: "add", max: 10, seed: 42 });
   assert.deepEqual(p1, p2);
@@ -68,21 +68,25 @@ test("T5: generateProblem deterministic, ranges, choices, recent guard", () => {
   for (const kind of ["add", "take", "combine", "compare", "missing"]) {
     for (let seed = 1; seed <= 1000; seed++) {
       const p = generateProblem({ kind, max: 10, seed });
-      assert.equal(p.choices.length, 3);
-      assert.equal(new Set(p.choices).size, 3);
+      assert.equal(p.choices.length, 4);
+      assert.equal(new Set(p.choices).size, 4);
       assert.ok(p.choices.includes(p.answer));
       for (const c of p.choices) {
-        assert.ok(Number.isInteger(c) && c >= 0 && c <= 10);
+        assert.ok(Number.isInteger(c) && c >= 0 && c <= 12);
       }
       if (kind === "add" || kind === "combine") {
         assert.ok(p.a >= 1 && p.b >= 1 && p.a + p.b <= 10);
+        assert.ok(Math.max(...p.choices) > p.answer);
       } else if (kind === "take") {
         assert.ok(p.a >= 2 && p.a <= 10 && p.b >= 1 && p.b <= p.a && p.answer === p.a - p.b);
+        if (p.answer >= 1) assert.ok(Math.min(...p.choices) < p.answer);
       } else if (kind === "compare") {
         assert.ok(p.a > p.b);
         assert.equal(p.answer, p.a - p.b);
+        if (p.answer >= 1) assert.ok(Math.min(...p.choices) < p.answer);
       } else if (kind === "missing") {
         assert.ok(p.a >= 2 && p.b >= 1 && p.b < p.a && p.answer === p.a - p.b);
+        if (p.answer >= 1) assert.ok(Math.min(...p.choices) < p.answer);
       }
     }
   }
@@ -90,6 +94,18 @@ test("T5: generateProblem deterministic, ranges, choices, recent guard", () => {
   for (let seed = 1; seed <= 50; seed++) {
     const p = generateProblem({ kind: "add", max: 5, seed, recent: [[2, 3], [2, 3]] });
     assert.ok(!(p.a === 2 && p.b === 3));
+  }
+
+  for (let seed = 1; seed <= 200; seed++) {
+    const eq = generateEquationChoices({ op: "mixed", max: 7, minFocus: 6, seed });
+    assert.equal(eq.choices.length, 4);
+    assert.equal(new Set(eq.choices.map((c) => c.label)).size, 4);
+    assert.equal(eq.choices.filter((c) => c.val === eq.target).length, 1);
+
+    const signP = generateOpSignProblem({ max: 7, minFocus: 6, seed });
+    assert.ok(signP.a >= 1 && signP.b >= 1);
+    assert.deepEqual(signP.choices, ["+", "−"]);
+    assert.equal(signP.answer === "+" ? signP.a + signP.b : signP.a - signP.b, signP.result);
   }
 });
 

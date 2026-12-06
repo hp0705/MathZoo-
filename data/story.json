@@ -75,8 +75,8 @@
     "counter": "hiki"
    },
    "intro": {
-    "vi": "Bé {name} đến Hồ Cá rồi! Mèo Mướp câu cá rồi chia cho bạn. Bé giúp Mèo tính nhé!",
-    "ja": "{name}ちゃん、さかなの いけに ついたよ！ねこの みけちゃんは つった さかなを ともだちに わけるよ。いっしょに かんがえよう！"
+    "vi": "Bé {name} đến Hồ Cá rồi! Mình cùng Mèo Mướp tập cộng và trừ trong phạm vi năm nhé!",
+    "ja": "{name}ちゃん、さかなの いけに ついたよ！みけちゃんと 5までの たしざんと ひきざんを しよう！"
    },
    "outro": {
     "vi": "Mèo Mướp có bữa cá thật ngon. Cảm ơn bé {name}!",
@@ -104,8 +104,8 @@
     "counter": "ko"
    },
    "intro": {
-    "vi": "Bé {name} giỏi quá, đến Sân Bóng rồi! Cáo Cam có rất nhiều bóng. Mình tính cùng Cáo nhé!",
-    "ja": "{name}ちゃん、ボールひろばに きたよ！きつねの こんちゃんの ボールで けいさんしよう！"
+    "vi": "Bé {name} giỏi quá, đến Sân Bóng rồi! Mình cùng Cáo Cam tập cộng và trừ trong phạm vi bảy nhé!",
+    "ja": "{name}ちゃん、ボールひろばに きたよ！きつねの こんちゃんと 7までの たしざんと ひきざんを しよう！"
    },
    "outro": {
     "vi": "Cáo Cam chơi bóng thật vui. Bé {name} tính giỏi lắm!",
@@ -133,8 +133,8 @@
     "counter": "ko"
    },
    "intro": {
-    "vi": "Bé {name} ơi, Voi Con thổi thật nhiều bóng bay! Mười bóng là một chục. Mình đếm đến hai mươi nhé!",
-    "ja": "{name}ちゃん、ぞうの ぱおちゃんが ふうせんを たくさん ふくらませたよ！じゅっこで ひとまとまり。にじゅうまで かぞえよう！"
+    "vi": "Bé {name} ơi, Voi Con có thật nhiều bóng bay! Mình cùng cộng trừ trong mười và học dấu lớn hơn, bé hơn nhé!",
+    "ja": "{name}ちゃん、ぞうの ぱおちゃんが ふうせんを たくさん もっているよ！10までの けいさんと くらべる しるしを あそぼう！"
    },
    "outro": {
     "vi": "Bóng bay bay lên trời rồi! Cảm ơn bé {name}, Voi Con vui lắm.",
@@ -162,8 +162,8 @@
     "counter": "hiki"
    },
    "intro": {
-    "vi": "Bé {name} ơi, trời tối rồi. Cú Mèo cần đếm đom đóm trên tháp, nhiều lắm, đến một trăm! Mình đếm theo chục nhé!",
-    "ja": "{name}ちゃん、よるに なったよ。ふくろうの ほーくんが とうの ほたるを かぞえるよ。ひゃくまで！じゅうずつ かぞえよう！"
+    "vi": "Bé {name} ơi, trời tối rồi. Cú Mèo cần đếm đom đóm đến hai mươi và một trăm, rồi so sánh số nữa nhé!",
+    "ja": "{name}ちゃん、よるに なったよ。ふくろうの ほーくんと 20から 100まで かぞえて くらべよう！"
    },
    "outro": {
     "vi": "Cả tháp sáng lấp lánh! Bé {name} đếm đến một trăm rồi, giỏi quá.",

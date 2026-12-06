@@ -1,7 +1,7 @@
 import { sanitizeName } from "../core/phrases.js";
 import { hasViVoice } from "../audio/speak.js";
 
-export function openParentModal(modalRoot, { progress, t, onUpdate, onReset }) {
+export function openParentModal(modalRoot, { progress, totalLessons = 85, t, onUpdate, onReset }) {
   const s = progress.settings;
   const totalStars = Object.values(progress.stars || {}).reduce((a, b) => a + b, 0);
   const doneCount = Object.keys(progress.stars || {}).length;
@@ -50,7 +50,7 @@ export function openParentModal(modalRoot, { progress, t, onUpdate, onReset }) {
         <input id="p-eyes" type="checkbox" ${s.showSignEyes !== false ? "checked" : ""} style="width:24px;height:24px;">
         <span>${t("parent.signEyes")}</span>
       </label>
-      <div><strong>${t("parent.progress")}:</strong> ${doneCount} / 82 (${totalStars} ★)</div>
+      <div><strong>${t("parent.progress")}:</strong> ${doneCount} / ${totalLessons} (${totalStars} ★)</div>
       <button id="p-reset" class="btn-pill" style="background:var(--amber-bg);border-color:var(--amber);font-size:20px;">${t("parent.reset")}</button>
     </div>
   `;

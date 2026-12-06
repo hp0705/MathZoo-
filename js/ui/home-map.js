@@ -67,7 +67,8 @@ export function renderHomeMap(container, { lessons, storyData, progress, t, lang
         <div class="stage-avatar">${renderAnimal(stageNum, 68)}</div>
         <div>
           <div class="stage-name">${ch.zone[lang]}</div>
-          <div style="font-size:16px;opacity:0.85">${ch.animal[lang]}</div>
+          <div style="font-size:15px;opacity:0.85">${ch.animal[lang]}</div>
+          <div class="stage-sub">${t(`ui.stageSub${stageNum}`)}</div>
         </div>
       </div>
       <div class="lesson-pills"></div>

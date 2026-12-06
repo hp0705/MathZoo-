@@ -1,8 +1,9 @@
 import { renderObject, renderAnimal } from "./artwork.js";
-import { generateProblem } from "../core/problem-gen.js";
+import { generateProblem, generateEquationChoices, generateOpSignProblem } from "../core/problem-gen.js";
 import { ordinalWords } from "../core/ordinal-time.js";
 import { numberToWords, countWords } from "../core/number-words.js";
 import { playCountNote } from "../audio/sfx.js";
+import { renderAnswerKeypad } from "./keypad.js";
 
 export function renderA5Split(container, { stage, max, chapter, lang, t, onComplete, onSpeakText }) {
   const total = Math.max(2, Math.min(10, 2 + Math.floor(Math.random() * (max - 1))));
@@ -266,63 +267,226 @@ export function renderA15Neighbor(container, { max = 10, lang, onResult, onSpeak
   if (onSpeakText) onSpeakText(promptSpeak);
 }
 
-export function renderA16Bond(container, { stage = 9, max = 10, lang, onResult, onSpeakText }) {
-  const cap = Math.max(3, Math.min(10, max));
-  const total = 2 + Math.floor(Math.random() * (cap - 1));
-  const partA = 1 + Math.floor(Math.random() * (total - 1));
-  const answer = total - partA;
-
-  const set = new Set([answer]);
-  for (let d = 1; set.size < 3 && d <= cap; d++) {
-    if (answer - d >= 1) set.add(answer - d);
-    if (set.size < 3 && answer + d <= cap) set.add(answer + d);
-  }
-  const choices = shuffleChoices([...set]);
+export function renderA16Bond(container, { stage = 9, activity = {}, max = 10, lang, t, onResult, onSpeakText }) {
+  const cap = Math.max(3, Math.min(10, activity.max || max));
+  const seed = (Date.now() & 0xffff) + stage * 19 + (activity.minFocus || 0);
+  const prob = generateProblem({
+    kind: "missing",
+    max: cap,
+    minFocus: activity.minFocus || 0,
+    choiceCount: 4,
+    seed
+  });
+  const total = prob.a;
+  const partA = prob.b;
+  const answer = prob.answer;
 
   const totalWord = numberToWords(total, lang);
   const partWord = numberToWords(partA, lang);
   const ansWord = numberToWords(answer, lang);
 
   const prompt = lang === "ja"
-    ? `${totalWord}は ${partWord}と いくつ？`
+    ? `${total}は ${partA}と いくつ？`
     : `${total} gồm ${partA} và mấy?`;
   const promptSpeak = lang === "ja"
-    ? prompt
+    ? `${totalWord}は ${partWord}と いくつ？`
     : `${totalWord} gồm ${partWord} và mấy?`;
 
   container.innerHTML = `
     <div class="lesson-layout">
       <p class="prompt-text">${prompt}</p>
-      <div class="big-numeral" style="font-size:52px">${total} = ${partA} + ?</div>
-      <div class="compare-arena" style="justify-content:center;gap:24px;">
-        <div class="compare-side" style="min-height:110px;">
-          <div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;">
-            ${Array.from({ length: partA }, () => renderObject(stage, 40)).join("")}
+      <div class="big-numeral" style="font-size:52px">${total} = ${partA} + <span class="answer-slot" id="a16-ans-slot">?</span></div>
+      <div class="math-visual-arena">
+        <div class="math-group-box">
+          <div class="math-group-items">
+            ${Array.from({ length: partA }, () => `<span class="obj-item" style="width:52px;height:52px;cursor:default">${renderObject(stage, 40)}</span>`).join("")}
           </div>
-          <div style="font-size:24px;font-weight:900">${partA}</div>
+          <div class="math-group-badge">${partA}</div>
         </div>
-        <div class="compare-side" style="min-height:110px;border-style:dashed;border-color:var(--accent);">
+        <div class="math-op-badge op-add">+</div>
+        <div class="math-group-box" style="border-style:dashed;border-color:var(--accent);background:#F4F0FF;">
           <span style="font-size:44px;font-weight:900;color:var(--accent)">?</span>
         </div>
       </div>
-      <div class="choices-row" id="a16-choices"></div>
+      <div id="a16-answer-area"></div>
     </div>
   `;
-  const row = container.querySelector("#a16-choices");
-  choices.forEach((val) => {
+
+  const ansSlot = container.querySelector("#a16-ans-slot");
+  const answerArea = container.querySelector("#a16-answer-area");
+
+  if (activity.inputMode === "keypad") {
+    const keypad = renderAnswerKeypad(answerArea, {
+      maxVal: Math.max(10, cap),
+      t,
+      onChange: (str) => {
+        ansSlot.textContent = str || "?";
+        ansSlot.classList.toggle("has-value", Boolean(str));
+      },
+      onSubmit: (val, submitBtn) => {
+        if (val === answer) {
+          submitBtn.classList.add("is-correct");
+          keypad.setDisabled(true);
+          ansSlot.textContent = String(answer);
+          ansSlot.classList.add("has-value");
+          onResult(true, submitBtn, ansWord);
+        } else {
+          submitBtn.classList.add("is-wrong");
+          onResult(false, submitBtn, ansWord, () => {
+            keypad.reset();
+            ansSlot.textContent = "?";
+            ansSlot.classList.remove("has-value");
+          });
+        }
+      }
+    });
+  } else {
+    const row = document.createElement("div");
+    row.className = "choices-row";
+    prob.choices.forEach((val) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "choice-card";
+      btn.textContent = String(val);
+      btn.addEventListener("click", () => {
+        if (val === answer) {
+          btn.classList.add("is-correct");
+          ansSlot.textContent = String(answer);
+          ansSlot.classList.add("has-value");
+          onResult(true, btn, ansWord);
+        } else {
+          btn.classList.add("is-wrong");
+          onResult(false, btn, ansWord, () => btn.classList.remove("is-wrong"));
+        }
+      });
+      row.appendChild(btn);
+    });
+    answerArea.appendChild(row);
+  }
+  if (onSpeakText) onSpeakText(promptSpeak);
+}
+
+export function renderA17PickEquation(container, { stage = 3, activity = {}, max = 5, lang, t, onResult, onSpeakText }) {
+  const cap = Math.max(2, Math.min(20, activity.max || max));
+  const seed = (Date.now() & 0xffff) + stage * 23 + (activity.minFocus || 0);
+  const prob = generateEquationChoices({
+    op: activity.kind || "add",
+    max: cap,
+    minFocus: activity.minFocus || 0,
+    choiceCount: 4,
+    seed
+  });
+
+  const targetWord = numberToWords(prob.target, lang);
+  const prompt = t("ui.pickEqPrompt").replace("{n}", String(prob.target));
+  const promptSpeak = t("ui.pickEqPrompt").replace("{n}", targetWord);
+
+  const visualTray = prob.target <= 10
+    ? `<div class="objects-tray" style="min-height:84px;padding:10px 16px;">${
+        prob.target === 0
+          ? `<span style="font-size:32px;font-weight:900;color:var(--accent)">0</span>`
+          : Array.from({ length: prob.target }, () => `<span class="obj-item" style="width:52px;height:52px;cursor:default">${renderObject(stage, 40)}</span>`).join("")
+      }</div>`
+    : "";
+
+  container.innerHTML = `
+    <div class="lesson-layout">
+      <p class="prompt-text">${prompt}</p>
+      <div class="big-numeral" style="font-size:64px">= ${prob.target}</div>
+      ${visualTray}
+      <div class="choices-row" id="a17-choices"></div>
+    </div>
+  `;
+
+  const row = container.querySelector("#a17-choices");
+  const correctChoice = prob.choices.find((c) => c.val === prob.target) || prob.choices[0];
+  const correctOpWord = correctChoice.op === "+" ? t("mathwords.add") : t("mathwords.sub");
+  const correctSpeech = `${numberToWords(correctChoice.a, lang)} ${correctOpWord} ${numberToWords(correctChoice.b, lang)} ${t("mathwords.eq")} ${targetWord}`;
+
+  prob.choices.forEach((choice) => {
     const btn = document.createElement("button");
-    btn.className = "choice-card";
-    btn.textContent = String(val);
+    btn.type = "button";
+    btn.className = "choice-card eq-card";
+    btn.textContent = choice.label;
     btn.addEventListener("click", () => {
-      if (val === answer) {
+      if (choice.val === prob.target) {
         btn.classList.add("is-correct");
-        onResult(true, btn, ansWord);
+        onResult(true, btn, correctSpeech, null, correctSpeech);
       } else {
         btn.classList.add("is-wrong");
-        onResult(false, btn, ansWord, () => btn.classList.remove("is-wrong"));
+        onResult(false, btn, correctSpeech, () => btn.classList.remove("is-wrong"));
       }
     });
     row.appendChild(btn);
   });
+
   if (onSpeakText) onSpeakText(promptSpeak);
+}
+
+export function renderA18PickSign(container, { stage = 3, activity = {}, max = 5, lang, t, onResult, onSpeakText }) {
+  const cap = Math.max(2, Math.min(20, activity.max || max));
+  const seed = (Date.now() & 0xffff) + stage * 29 + (activity.minFocus || 0);
+  const prob = generateOpSignProblem({
+    max: cap,
+    minFocus: activity.minFocus || 0,
+    seed
+  });
+
+  const prompt = t("ui.pickSignPrompt");
+
+  const makeBox = (count) => {
+    if (count === 0) {
+      return `<div class="math-group-box"><span style="font-size:34px;font-weight:900;color:var(--accent)">0</span><div class="math-group-badge">0</div></div>`;
+    }
+    const items = Array.from({ length: Math.min(10, count) }, () =>
+      `<span class="obj-item" style="width:48px;height:48px;cursor:default">${renderObject(stage, 38)}</span>`
+    ).join("");
+    return `<div class="math-group-box"><div class="math-group-items">${items}</div><div class="math-group-badge">${count}</div></div>`;
+  };
+
+  container.innerHTML = `
+    <div class="lesson-layout">
+      <p class="prompt-text">${prompt}</p>
+      <div class="big-numeral" style="font-size:56px">${prob.a} <span class="answer-slot" id="a18-sign-slot">?</span> ${prob.b} = ${prob.result}</div>
+      <div class="math-visual-arena">
+        ${makeBox(prob.a)}
+        <div class="math-op-badge op-eq">→</div>
+        ${makeBox(prob.result)}
+      </div>
+      <div class="choices-row" id="a18-choices"></div>
+    </div>
+  `;
+
+  const signSlot = container.querySelector("#a18-sign-slot");
+  const row = container.querySelector("#a18-choices");
+  const opWord = prob.answer === "+" ? t("mathwords.add") : t("mathwords.sub");
+  const ansSpeech = `${numberToWords(prob.a, lang)} ${opWord} ${numberToWords(prob.b, lang)} ${t("mathwords.eq")} ${numberToWords(prob.result, lang)}`;
+
+  prob.choices.forEach((sym) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "choice-card";
+    btn.style.fontSize = "52px";
+    btn.textContent = sym;
+    btn.addEventListener("click", () => {
+      const isAddBtn = sym === "+";
+      const isCorrect = isAddBtn === (prob.answer === "+");
+      signSlot.textContent = sym;
+      signSlot.classList.add("has-value");
+      if (isCorrect) {
+        btn.classList.add("is-correct");
+        onResult(true, btn, opWord, null, ansSpeech);
+      } else {
+        btn.classList.add("is-wrong");
+        onResult(false, btn, opWord, () => {
+          btn.classList.remove("is-wrong");
+          signSlot.textContent = "?";
+          signSlot.classList.remove("has-value");
+        });
+      }
+    });
+    row.appendChild(btn);
+  });
+
+  if (onSpeakText) onSpeakText(prompt);
 }

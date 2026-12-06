@@ -36,7 +36,22 @@
     "positionPrompt": "Chạm vào đồ vật ở bên {pos} nhé!",
     "measurePrompt": "Dài bằng mấy khối?",
     "daySeasonPrompt": "Chọn đúng câu trả lời nhé!",
-    "clockPrompt": "Đồng hồ chỉ mấy giờ?"
+    "clockPrompt": "Đồng hồ chỉ mấy giờ?",
+    "quickAddPrompt": "Tính nhanh phép cộng nhé!",
+    "quickSubPrompt": "Tính nhanh phép trừ nhé!",
+    "pickEqPrompt": "Phép tính nào bằng {n}?",
+    "pickSignPrompt": "Chọn dấu + hay − nhé!",
+    "keypadHint": "Chạm số rồi giữ nút Kiểm tra nhé",
+    "equalDone": "Hai bên bằng nhau rồi!",
+    "stageSub1": "Đếm 1–5",
+    "stageSub2": "Số 0–10 & thứ tự",
+    "stageSub3": "Cộng & Trừ trong 5",
+    "stageSub4": "Cộng & Trừ trong 7",
+    "stageSub5": "± trong 10 & dấu > < =",
+    "stageSub6": "Đếm 20–100 & dấu",
+    "stageSub7": "Thành thạo trong 10",
+    "stageSub8": "Tròn chục & qua 10",
+    "stageSub9": "Hình, vị trí, đo, giờ"
   },
   "hint": {
     "recount": "Mình cùng đếm lại từng cái nhé!",

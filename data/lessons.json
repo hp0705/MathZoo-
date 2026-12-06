@@ -1022,35 +1022,9 @@
       "storyBeat": "open",
       "activities": [
         {
-          "type": "A4",
-          "kind": "add",
-          "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A5",
-          "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "combine",
-          "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
           "type": "A3",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
           ]
@@ -1058,20 +1032,76 @@
         {
           "type": "A4",
           "kind": "add",
+          "style": "story",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A2",
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "combine",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "add",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         }
       ]
@@ -1089,16 +1119,31 @@
         {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A5",
+          "type": "A4",
+          "kind": "add",
+          "style": "story",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
@@ -1106,37 +1151,55 @@
         {
           "type": "A4",
           "kind": "combine",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A3",
+          "type": "A17",
+          "kind": "add",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-cmp-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A2",
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         }
       ]
@@ -1154,16 +1217,31 @@
         {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A5",
+          "type": "A4",
+          "kind": "add",
+          "style": "story",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
@@ -1171,37 +1249,55 @@
         {
           "type": "A4",
           "kind": "combine",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A3",
+          "type": "A17",
+          "kind": "add",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-cmp-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A2",
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         }
       ]
@@ -1219,16 +1315,31 @@
         {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A5",
+          "type": "A4",
+          "kind": "add",
+          "style": "story",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
@@ -1236,37 +1347,55 @@
         {
           "type": "A4",
           "kind": "combine",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A3",
+          "type": "A17",
+          "kind": "add",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-cmp-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A2",
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         }
       ]
@@ -1276,62 +1405,97 @@
       "stage": 3,
       "order": 5,
       "title": {
-        "vi": "Phép cộng trong 5 (5)",
-        "ja": "5までの たしざん (5)"
+        "vi": "Phép trừ trong 5 (1)",
+        "ja": "5までの ひきざん (1)"
       },
       "storyBeat": "mid",
       "activities": [
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A5",
-          "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A3",
-          "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-cmp-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
-          "type": "A2",
+          "type": "A17",
+          "kind": "take",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         }
       ]
@@ -1341,62 +1505,97 @@
       "stage": 3,
       "order": 6,
       "title": {
-        "vi": "Phép cộng trong 5 (6)",
-        "ja": "5までの たしざん (6)"
+        "vi": "Phép trừ trong 5 (2)",
+        "ja": "5までの ひきざん (2)"
       },
       "storyBeat": "mid",
       "activities": [
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A5",
-          "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A3",
-          "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-cmp-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
-          "type": "A2",
+          "type": "A17",
+          "kind": "take",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         }
       ]
@@ -1406,62 +1605,95 @@
       "stage": 3,
       "order": 7,
       "title": {
-        "vi": "Phép cộng trong 5 (7)",
-        "ja": "5までの たしざん (7)"
+        "vi": "Phép trừ trong 5 (3)",
+        "ja": "5までの ひきざん (3)"
       },
       "storyBeat": "mid",
       "activities": [
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A5",
-          "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
-          "type": "A3",
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "take",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "compare",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         }
       ]
@@ -1471,62 +1703,95 @@
       "stage": 3,
       "order": 8,
       "title": {
-        "vi": "Phép cộng trong 5 (8)",
-        "ja": "5までの たしざん (8)"
+        "vi": "Phép trừ trong 5 (4)",
+        "ja": "5までの ひきざん (4)"
       },
       "storyBeat": "mid",
       "activities": [
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A5",
-          "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
-          "type": "A3",
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "take",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "compare",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         }
       ]
@@ -1536,62 +1801,187 @@
       "stage": 3,
       "order": 9,
       "title": {
-        "vi": "Phép cộng trong 5 (9)",
-        "ja": "5までの たしざん (9)"
+        "vi": "Ôn cộng trừ trong 5 (1)",
+        "ja": "5までの たしざん・ひきざん (1)"
+      },
+      "storyBeat": "mid",
+      "activities": [
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 5,
+          "showSymbols": true,
+          "review": true,
+          "count": 2,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3-l10",
+      "stage": 3,
+      "order": 10,
+      "title": {
+        "vi": "Ôn cộng trừ trong 5 (2)",
+        "ja": "5までの たしざん・ひきざん (2)"
       },
       "storyBeat": "close",
       "activities": [
         {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 5,
-          "showSymbols": false,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A5",
-          "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 5,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A3",
+          "type": "A17",
+          "kind": "mixed",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
-            "story-cmp-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 5,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A2",
+          "type": "A18",
+          "kind": "mixed",
           "max": 5,
-          "showSymbols": false,
+          "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         }
       ]
@@ -1601,63 +1991,99 @@
       "stage": 4,
       "order": 1,
       "title": {
-        "vi": "Phép trừ trong 10 (1)",
-        "ja": "10までの ひきざん (1)"
+        "vi": "Phép cộng trong 7 (1)",
+        "ja": "7までの たしざん (1)"
       },
       "storyBeat": "open",
       "activities": [
         {
-          "type": "A6",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-ten-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "take",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "missing",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "take",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "compare",
-          "max": 10,
+          "type": "A3",
+          "max": 7,
           "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 10,
+          "type": "A4",
+          "kind": "add",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "combine",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "add",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         }
       ]
@@ -1667,63 +2093,103 @@
       "stage": 4,
       "order": 2,
       "title": {
-        "vi": "Phép trừ trong 10 (2)",
-        "ja": "10までの ひきざん (2)"
+        "vi": "Phép cộng trong 7 (2)",
+        "ja": "7までの たしざん (2)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A6",
-          "max": 10,
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-ten-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "take",
-          "max": 10,
+          "kind": "add",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "missing",
-          "max": 10,
+          "kind": "combine",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "add",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "take",
-          "max": 10,
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "compare",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-cmp-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 10,
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         }
       ]
@@ -1733,63 +2199,103 @@
       "stage": 4,
       "order": 3,
       "title": {
-        "vi": "Phép trừ trong 10 (3)",
-        "ja": "10までの ひきざん (3)"
+        "vi": "Phép cộng trong 7 (3)",
+        "ja": "7までの たしざん (3)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A6",
-          "max": 10,
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-ten-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "take",
-          "max": 10,
+          "kind": "add",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "missing",
-          "max": 10,
+          "kind": "combine",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "add",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "take",
-          "max": 10,
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "compare",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-cmp-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 10,
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         }
       ]
@@ -1799,63 +2305,103 @@
       "stage": 4,
       "order": 4,
       "title": {
-        "vi": "Phép trừ trong 10 (4)",
-        "ja": "10までの ひきざん (4)"
+        "vi": "Phép cộng trong 7 (4)",
+        "ja": "7までの たしざん (4)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A6",
-          "max": 10,
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-ten-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "take",
-          "max": 10,
+          "kind": "add",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "missing",
-          "max": 10,
+          "kind": "combine",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "add",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "take",
-          "max": 10,
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "compare",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-cmp-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 10,
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         }
       ]
@@ -1865,23 +2411,52 @@
       "stage": 4,
       "order": 5,
       "title": {
-        "vi": "Phép trừ trong 10 (5)",
-        "ja": "10までの ひきざん (5)"
+        "vi": "Phép trừ trong 7 (1)",
+        "ja": "7までの ひきざん (1)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A6",
-          "max": 10,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-ten-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "take",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -1890,7 +2465,9 @@
         {
           "type": "A4",
           "kind": "missing",
-          "max": 10,
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -1899,7 +2476,10 @@
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -1907,16 +2487,22 @@
         },
         {
           "type": "A4",
-          "kind": "compare",
-          "max": 10,
+          "kind": "missing",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-cmp-01"
+            "story-take-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 10,
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "review": true,
           "count": 2,
@@ -1931,23 +2517,52 @@
       "stage": 4,
       "order": 6,
       "title": {
-        "vi": "Phép trừ trong 10 (6)",
-        "ja": "10までの ひきざん (6)"
+        "vi": "Phép trừ trong 7 (2)",
+        "ja": "7までの ひきざん (2)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A6",
-          "max": 10,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-ten-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "take",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -1956,7 +2571,9 @@
         {
           "type": "A4",
           "kind": "missing",
-          "max": 10,
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -1965,7 +2582,10 @@
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -1973,16 +2593,22 @@
         },
         {
           "type": "A4",
-          "kind": "compare",
-          "max": 10,
+          "kind": "missing",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-cmp-01"
+            "story-take-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 10,
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "review": true,
           "count": 2,
@@ -1997,23 +2623,52 @@
       "stage": 4,
       "order": 7,
       "title": {
-        "vi": "Phép trừ trong 10 (7)",
-        "ja": "10までの ひきざん (7)"
+        "vi": "Phép trừ trong 7 (3)",
+        "ja": "7までの ひきざん (3)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A6",
-          "max": 10,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-ten-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "take",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -2022,7 +2677,9 @@
         {
           "type": "A4",
           "kind": "missing",
-          "max": 10,
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -2031,7 +2688,10 @@
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -2040,15 +2700,21 @@
         {
           "type": "A4",
           "kind": "compare",
-          "max": 10,
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 10,
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "review": true,
           "count": 2,
@@ -2063,23 +2729,52 @@
       "stage": 4,
       "order": 8,
       "title": {
-        "vi": "Phép trừ trong 10 (8)",
-        "ja": "10までの ひきざん (8)"
+        "vi": "Phép trừ trong 7 (4)",
+        "ja": "7までの ひきざん (4)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A6",
-          "max": 10,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-ten-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "story",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "take",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -2088,7 +2783,9 @@
         {
           "type": "A4",
           "kind": "missing",
-          "max": 10,
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -2097,7 +2794,10 @@
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -2106,15 +2806,21 @@
         {
           "type": "A4",
           "kind": "compare",
-          "max": 10,
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 10,
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "review": true,
           "count": 2,
@@ -2129,32 +2835,72 @@
       "stage": 4,
       "order": 9,
       "title": {
-        "vi": "Phép trừ trong 10 (9)",
-        "ja": "10までの ひきざん (9)"
+        "vi": "Ôn cộng trừ trong 7 (1)",
+        "ja": "7までの たしざん・ひきざん (1)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A6",
-          "max": 10,
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-ten-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "missing",
-          "max": 10,
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -2163,29 +2909,25 @@
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
           ]
         },
         {
-          "type": "A4",
-          "kind": "compare",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-cmp-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 10,
+          "type": "A18",
+          "kind": "mixed",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         }
       ]
@@ -2195,32 +2937,72 @@
       "stage": 4,
       "order": 10,
       "title": {
-        "vi": "Phép trừ trong 10 (10)",
-        "ja": "10までの ひきざん (10)"
+        "vi": "Ôn cộng trừ trong 7 (2)",
+        "ja": "7までの たしざん・ひきざん (2)"
       },
       "storyBeat": "close",
       "activities": [
         {
-          "type": "A6",
-          "max": 10,
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
-            "story-ten-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "missing",
-          "max": 10,
+          "inputMode": "choice",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
@@ -2229,29 +3011,25 @@
         {
           "type": "A4",
           "kind": "take",
-          "max": 10,
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
           ]
         },
         {
-          "type": "A4",
-          "kind": "compare",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-cmp-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 10,
+          "type": "A18",
+          "kind": "mixed",
+          "max": 7,
+          "minFocus": 6,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         }
       ]
@@ -2261,60 +3039,99 @@
       "stage": 5,
       "order": 1,
       "title": {
-        "vi": "Đếm đến 20 và dấu (1)",
-        "ja": "20までと くらべる しるし (1)"
+        "vi": "Phép cộng trong 10 (1)",
+        "ja": "10までの たしざん (1)"
       },
       "storyBeat": "open",
       "activities": [
         {
-          "type": "A1",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
           "type": "A6",
-          "max": 20,
+          "max": 10,
           "showSymbols": true,
           "voiceIds": [
             "story-ten-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A7",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 20,
+          "type": "A4",
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "add",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         }
       ]
@@ -2324,60 +3141,99 @@
       "stage": 5,
       "order": 2,
       "title": {
-        "vi": "Đếm đến 20 và dấu (2)",
-        "ja": "20までと くらべる しるし (2)"
+        "vi": "Phép cộng trong 10 (2)",
+        "ja": "10までの たしざん (2)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A1",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
           "type": "A6",
-          "max": 20,
+          "max": 10,
           "showSymbols": true,
           "voiceIds": [
             "story-ten-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A7",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 20,
+          "type": "A4",
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "add",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         }
       ]
@@ -2387,60 +3243,99 @@
       "stage": 5,
       "order": 3,
       "title": {
-        "vi": "Đếm đến 20 và dấu (3)",
-        "ja": "20までと くらべる しるし (3)"
+        "vi": "Phép cộng trong 10 (3)",
+        "ja": "10までの たしざん (3)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A1",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
           "type": "A6",
-          "max": 20,
+          "max": 10,
           "showSymbols": true,
           "voiceIds": [
             "story-ten-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A7",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "choice",
           "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 20,
+          "type": "A4",
+          "kind": "combine",
+          "style": "story",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "add",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         }
       ]
@@ -2450,60 +3345,102 @@
       "stage": 5,
       "order": 4,
       "title": {
-        "vi": "Đếm đến 20 và dấu (4)",
-        "ja": "20までと くらべる しるし (4)"
+        "vi": "Phép trừ trong 10 (1)",
+        "ja": "10までの ひきざん (1)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A1",
-          "max": 20,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A6",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-ten-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A7",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
           "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 20,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "take",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "compare",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-cmp-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         }
       ]
@@ -2513,60 +3450,102 @@
       "stage": 5,
       "order": 5,
       "title": {
-        "vi": "Đếm đến 20 và dấu (5)",
-        "ja": "20までと くらべる しるし (5)"
+        "vi": "Phép trừ trong 10 (2)",
+        "ja": "10までの ひきざん (2)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A1",
-          "max": 20,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A6",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-ten-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A7",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
           "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 20,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "take",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "compare",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-cmp-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         }
       ]
@@ -2576,60 +3555,102 @@
       "stage": 5,
       "order": 6,
       "title": {
-        "vi": "Đếm đến 20 và dấu (6)",
-        "ja": "20までと くらべる しるし (6)"
+        "vi": "Phép trừ trong 10 (3)",
+        "ja": "10までの ひきざん (3)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A1",
-          "max": 20,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A6",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-ten-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A7",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "choice",
           "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 20,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "take",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "compare",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-cmp-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "story",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         }
       ]
@@ -2639,60 +3660,98 @@
       "stage": 5,
       "order": 7,
       "title": {
-        "vi": "Đếm đến 20 và dấu (7)",
-        "ja": "20までと くらべる しるし (7)"
+        "vi": "Ôn cộng trừ trong 10",
+        "ja": "10までの たしざん・ひきざん"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A1",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A6",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-ten-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A7",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "voiceIds": [
             "story-add-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 20,
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "keypad",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "compare",
+          "inputMode": "choice",
+          "max": 10,
+          "minFocus": 8,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-cmp-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 10,
+          "minFocus": 8,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         }
       ]
@@ -2702,8 +3761,8 @@
       "stage": 5,
       "order": 8,
       "title": {
-        "vi": "Đếm đến 20 và dấu (8)",
-        "ja": "20までと くらべる しるし (8)"
+        "vi": "Làm quen dấu lớn hơn (>)",
+        "ja": "おおきいの しるし (>)"
       },
       "storyBeat": "mid",
       "activities": [
@@ -2712,24 +3771,24 @@
           "variant": "a",
           "max": 10,
           "allowEqual": false,
+          "focusSign": ">",
           "eyes": true,
           "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
-          ],
-          "focusSign": ">"
+          ]
         },
         {
           "type": "A10",
           "variant": "b",
           "max": 10,
           "allowEqual": false,
+          "focusSign": ">",
           "eyes": true,
           "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
-          ],
-          "focusSign": ">"
+          ]
         },
         {
           "type": "A6",
@@ -2744,33 +3803,36 @@
           "variant": "a",
           "max": 10,
           "allowEqual": false,
+          "focusSign": ">",
           "eyes": true,
           "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
-          ],
-          "focusSign": ">"
+          ]
         },
         {
           "type": "A10",
           "variant": "b",
           "max": 10,
           "allowEqual": false,
+          "focusSign": ">",
           "eyes": true,
           "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
-          ],
-          "focusSign": ">"
+          ]
         },
         {
-          "type": "A2",
-          "max": 20,
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         }
       ]
@@ -2780,8 +3842,8 @@
       "stage": 5,
       "order": 9,
       "title": {
-        "vi": "Đếm đến 20 và dấu (9)",
-        "ja": "20までと くらべる しるし (9)"
+        "vi": "Làm quen dấu bé hơn (<) & =",
+        "ja": "ちいさいの しるし (<) と ="
       },
       "storyBeat": "mid",
       "activities": [
@@ -2790,31 +3852,11 @@
           "variant": "a",
           "max": 10,
           "allowEqual": true,
+          "focusSign": "<",
           "eyes": true,
           "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
-          ],
-          "focusSign": "<"
-        },
-        {
-          "type": "A10",
-          "variant": "b",
-          "max": 10,
-          "allowEqual": true,
-          "eyes": true,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-cmp-01"
-          ],
-          "focusSign": "<"
-        },
-        {
-          "type": "A1",
-          "max": 20,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
           ]
         },
         {
@@ -2822,20 +3864,42 @@
           "variant": "b",
           "max": 10,
           "allowEqual": true,
+          "focusSign": "<",
           "eyes": true,
           "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
-          ],
-          "focusSign": "<"
+          ]
+        },
+        {
+          "type": "A3",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-cmp-01"
+          ]
+        },
+        {
+          "type": "A10",
+          "variant": "b",
+          "max": 10,
+          "allowEqual": true,
+          "focusSign": "<",
+          "eyes": true,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-cmp-01"
+          ]
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
@@ -2843,14 +3907,14 @@
           "variant": "b",
           "max": 10,
           "allowEqual": true,
+          "focusSign": "<",
           "eyes": true,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
             "story-cmp-01"
-          ],
-          "focusSign": "<"
+          ]
         }
       ]
     },
@@ -2859,15 +3923,15 @@
       "stage": 5,
       "order": 10,
       "title": {
-        "vi": "Đếm đến 20 và dấu (10)",
-        "ja": "20までと くらべる しるし (10)"
+        "vi": "Trộn ba dấu > < =",
+        "ja": "3つの しるし > < ="
       },
       "storyBeat": "close",
       "activities": [
         {
           "type": "A10",
           "variant": "a",
-          "max": 20,
+          "max": 10,
           "allowEqual": true,
           "eyes": false,
           "showSymbols": true,
@@ -2878,7 +3942,7 @@
         {
           "type": "A10",
           "variant": "b",
-          "max": 20,
+          "max": 10,
           "allowEqual": true,
           "eyes": false,
           "showSymbols": true,
@@ -2887,17 +3951,18 @@
           ]
         },
         {
-          "type": "A1",
-          "max": 20,
+          "type": "A18",
+          "kind": "mixed",
+          "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A10",
           "variant": "b",
-          "max": 20,
+          "max": 10,
           "allowEqual": true,
           "eyes": false,
           "showSymbols": true,
@@ -2908,6 +3973,8 @@
         {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -2917,7 +3984,7 @@
         {
           "type": "A10",
           "variant": "b",
-          "max": 20,
+          "max": 10,
           "allowEqual": true,
           "eyes": false,
           "showSymbols": true,
@@ -2934,60 +4001,62 @@
       "stage": 6,
       "order": 1,
       "title": {
-        "vi": "Đếm đến 100 (1)",
-        "ja": "100までの すうじ (1)"
+        "vi": "Đếm đến 20 & dấu (1)",
+        "ja": "20までの すうじと しるし (1)"
       },
       "storyBeat": "open",
       "activities": [
         {
-          "type": "A9",
-          "max": 100,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-board-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 100,
+          "type": "A1",
+          "max": 20,
           "showSymbols": true,
           "voiceIds": [
             "story-count-01"
           ]
         },
         {
-          "type": "A9",
-          "max": 100,
+          "type": "A6",
+          "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-board-01"
+            "story-ten-01"
           ]
         },
         {
-          "type": "A11",
-          "kind": "ordinal",
+          "type": "A2",
+          "max": 20,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-count-01"
+          ]
+        },
+        {
+          "type": "A7",
+          "max": 20,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-count-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A2",
-          "max": 100,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A9",
-          "max": 100,
+          "max": 20,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-board-01"
+            "story-count-01"
           ]
         }
       ]
@@ -2997,60 +4066,62 @@
       "stage": 6,
       "order": 2,
       "title": {
-        "vi": "Đếm đến 100 (2)",
-        "ja": "100までの すうじ (2)"
+        "vi": "Đếm đến 20 & dấu (2)",
+        "ja": "20までの すうじと しるし (2)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A9",
-          "max": 100,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-board-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 100,
+          "type": "A1",
+          "max": 20,
           "showSymbols": true,
           "voiceIds": [
             "story-count-01"
           ]
         },
         {
-          "type": "A9",
-          "max": 100,
+          "type": "A6",
+          "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-board-01"
+            "story-ten-01"
           ]
         },
         {
-          "type": "A11",
-          "kind": "ordinal",
+          "type": "A2",
+          "max": 20,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-count-01"
+          ]
+        },
+        {
+          "type": "A7",
+          "max": 20,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-count-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         },
         {
           "type": "A2",
-          "max": 100,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A9",
-          "max": 100,
+          "max": 20,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-board-01"
+            "story-count-01"
           ]
         }
       ]
@@ -3060,50 +4131,52 @@
       "stage": 6,
       "order": 3,
       "title": {
-        "vi": "Đếm đến 100 (3)",
-        "ja": "100までの すうじ (3)"
+        "vi": "Đếm đến 20 & dấu (3)",
+        "ja": "20までの すうじと しるし (3)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A9",
-          "max": 100,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-board-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 100,
+          "type": "A1",
+          "max": 20,
           "showSymbols": true,
           "voiceIds": [
             "story-count-01"
           ]
         },
         {
-          "type": "A9",
-          "max": 100,
+          "type": "A6",
+          "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-board-01"
+            "story-ten-01"
           ]
         },
         {
-          "type": "A11",
-          "kind": "ordinal",
+          "type": "A2",
+          "max": 20,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-count-01"
+          ]
+        },
+        {
+          "type": "A7",
+          "max": 20,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-count-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 100,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
+            "story-add-01"
           ]
         },
         {
@@ -3126,60 +4199,65 @@
       "stage": 6,
       "order": 4,
       "title": {
-        "vi": "Đếm đến 100 (4)",
-        "ja": "100までの すうじ (4)"
+        "vi": "Đếm đến 20 & dấu (4)",
+        "ja": "20までの すうじと しるし (4)"
       },
       "storyBeat": "mid",
       "activities": [
         {
-          "type": "A9",
-          "max": 100,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-board-01"
-          ]
-        },
-        {
-          "type": "A2",
-          "max": 100,
+          "type": "A1",
+          "max": 20,
           "showSymbols": true,
           "voiceIds": [
             "story-count-01"
           ]
         },
         {
-          "type": "A9",
-          "max": 100,
+          "type": "A6",
+          "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-board-01"
+            "story-ten-01"
           ]
         },
         {
-          "type": "A11",
-          "kind": "ordinal",
+          "type": "A2",
+          "max": 20,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-count-01"
+          ]
+        },
+        {
+          "type": "A7",
+          "max": 20,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-count-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-count-01"
+            "story-take-01"
           ]
         },
         {
-          "type": "A2",
-          "max": 100,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-count-01"
-          ]
-        },
-        {
-          "type": "A9",
-          "max": 100,
+          "type": "A10",
+          "variant": "b",
+          "max": 20,
+          "allowEqual": true,
+          "eyes": false,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-board-01"
+            "story-cmp-01"
           ]
         }
       ]
@@ -3189,8 +4267,8 @@
       "stage": 6,
       "order": 5,
       "title": {
-        "vi": "Đếm đến 100 (5)",
-        "ja": "100までの すうじ (5)"
+        "vi": "Đếm đến 100 (1)",
+        "ja": "100までの すうじ (1)"
       },
       "storyBeat": "mid",
       "activities": [
@@ -3252,8 +4330,8 @@
       "stage": 6,
       "order": 6,
       "title": {
-        "vi": "Đếm đến 100 (6)",
-        "ja": "100までの すうじ (6)"
+        "vi": "Đếm đến 100 (2)",
+        "ja": "100までの すうじ (2)"
       },
       "storyBeat": "mid",
       "activities": [
@@ -3318,8 +4396,8 @@
       "stage": 6,
       "order": 7,
       "title": {
-        "vi": "Đếm đến 100 (7)",
-        "ja": "100までの すうじ (7)"
+        "vi": "Đếm đến 100 (3)",
+        "ja": "100までの すうじ (3)"
       },
       "storyBeat": "mid",
       "activities": [
@@ -3381,8 +4459,8 @@
       "stage": 6,
       "order": 8,
       "title": {
-        "vi": "Đếm đến 100 (8)",
-        "ja": "100までの すうじ (8)"
+        "vi": "Đếm đến 100 (4)",
+        "ja": "100までの すうじ (4)"
       },
       "storyBeat": "mid",
       "activities": [
@@ -3444,8 +4522,8 @@
       "stage": 6,
       "order": 9,
       "title": {
-        "vi": "Đếm đến 100 (9)",
-        "ja": "100までの すうじ (9)"
+        "vi": "Ôn dấu trong phạm vi 20",
+        "ja": "20までの しるし ふくしゅう"
       },
       "storyBeat": "mid",
       "activities": [
@@ -3516,8 +4594,8 @@
       "stage": 6,
       "order": 10,
       "title": {
-        "vi": "Đếm đến 100 (10)",
-        "ja": "100までの すうじ (10)"
+        "vi": "So sánh số hai chữ số",
+        "ja": "おおきい かずを くらべよう"
       },
       "storyBeat": "close",
       "activities": [
@@ -3593,6 +4671,7 @@
         {
           "type": "A4",
           "kind": "add",
+          "inputMode": "choice",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -3601,7 +4680,19 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -3609,34 +4700,48 @@
           ]
         },
         {
-          "type": "A5",
+          "type": "A17",
+          "kind": "mixed",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
             "story-add-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "choice",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "compare",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-cmp-01"
           ]
         },
         {
           "type": "A4",
           "kind": "add",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "combine",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "review": true,
@@ -3659,16 +4764,8 @@
       "activities": [
         {
           "type": "A4",
-          "kind": "add",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A4",
           "kind": "combine",
+          "inputMode": "choice",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -3676,34 +4773,69 @@
           ]
         },
         {
-          "type": "A5",
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
             "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "choice",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "compare",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-cmp-01"
           ]
         },
         {
           "type": "A4",
           "kind": "add",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "combine",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "review": true,
@@ -3726,7 +4858,8 @@
       "activities": [
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "take",
+          "inputMode": "choice",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -3735,7 +4868,19 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -3743,7 +4888,17 @@
           ]
         },
         {
-          "type": "A5",
+          "type": "A17",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -3752,7 +4907,8 @@
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "missing",
+          "inputMode": "choice",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -3761,11 +4917,12 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "compare",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-cmp-01"
           ]
         },
         {
@@ -3795,51 +4952,78 @@
       "activities": [
         {
           "type": "A4",
+          "kind": "compare",
+          "inputMode": "choice",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-take-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "choice",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "compare",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-cmp-01"
+          ]
+        },
+        {
+          "type": "A4",
           "kind": "add",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "combine",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A5",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "add",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "combine",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-add-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "review": true,
@@ -3862,25 +5046,67 @@
       "activities": [
         {
           "type": "A4",
+          "kind": "missing",
+          "inputMode": "choice",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
           "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "missing",
+          "inputMode": "choice",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "compare",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -3889,31 +5115,15 @@
         },
         {
           "type": "A4",
-          "kind": "take",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "missing",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "take",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         }
       ]
@@ -3930,7 +5140,19 @@
       "activities": [
         {
           "type": "A4",
+          "kind": "add",
+          "inputMode": "choice",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
           "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -3938,39 +5160,51 @@
           ]
         },
         {
-          "type": "A4",
-          "kind": "missing",
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "missing",
+          "inputMode": "choice",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "compare",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
             "story-cmp-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "take",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "missing",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
           ]
         },
         {
@@ -4000,25 +5234,67 @@
       "activities": [
         {
           "type": "A4",
+          "kind": "combine",
+          "inputMode": "choice",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
           "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "missing",
+          "inputMode": "choice",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "compare",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -4027,31 +5303,15 @@
         },
         {
           "type": "A4",
-          "kind": "take",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "missing",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "take",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         }
       ]
@@ -4069,24 +5329,66 @@
         {
           "type": "A4",
           "kind": "take",
+          "inputMode": "choice",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A4",
+          "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
             "story-take-01"
+          ]
+        },
+        {
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "missing",
+          "inputMode": "choice",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
           "kind": "compare",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -4095,31 +5397,15 @@
         },
         {
           "type": "A4",
-          "kind": "take",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "missing",
-          "max": 10,
-          "showSymbols": true,
-          "voiceIds": [
-            "story-take-01"
-          ]
-        },
-        {
-          "type": "A4",
-          "kind": "take",
+          "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "review": true,
           "count": 2,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         }
       ]
@@ -4148,6 +5434,7 @@
         {
           "type": "A4",
           "kind": "combine",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -4168,6 +5455,7 @@
         {
           "type": "A4",
           "kind": "compare",
+          "inputMode": "choice",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -4177,6 +5465,7 @@
         {
           "type": "A4",
           "kind": "missing",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -4211,6 +5500,7 @@
         {
           "type": "A4",
           "kind": "missing",
+          "inputMode": "choice",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -4220,6 +5510,8 @@
         {
           "type": "A4",
           "kind": "take",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -4227,7 +5519,27 @@
           ]
         },
         {
-          "type": "A5",
+          "type": "A16",
+          "topic": "bond",
+          "inputMode": "keypad",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A17",
+          "kind": "mixed",
+          "max": 10,
+          "showSymbols": true,
+          "voiceIds": [
+            "story-add-01"
+          ]
+        },
+        {
+          "type": "A18",
+          "kind": "mixed",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -4237,6 +5549,7 @@
         {
           "type": "A4",
           "kind": "missing",
+          "inputMode": "choice",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -4246,6 +5559,7 @@
         {
           "type": "A4",
           "kind": "compare",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "voiceIds": [
@@ -4255,6 +5569,8 @@
         {
           "type": "A4",
           "kind": "add",
+          "style": "quick",
+          "inputMode": "keypad",
           "max": 10,
           "showSymbols": true,
           "review": true,
@@ -4278,6 +5594,7 @@
         {
           "type": "A4",
           "kind": "add",
+          "inputMode": "choice",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4286,11 +5603,12 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "inputMode": "keypad",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
@@ -4303,7 +5621,8 @@
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "combine",
+          "inputMode": "keypad",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4312,7 +5631,8 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "missing",
+          "inputMode": "choice",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4344,6 +5664,7 @@
         {
           "type": "A4",
           "kind": "add",
+          "inputMode": "choice",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4352,11 +5673,12 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "inputMode": "keypad",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
@@ -4369,7 +5691,8 @@
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "combine",
+          "inputMode": "keypad",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4378,7 +5701,8 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "missing",
+          "inputMode": "choice",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4410,6 +5734,7 @@
         {
           "type": "A4",
           "kind": "add",
+          "inputMode": "choice",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4418,11 +5743,12 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "inputMode": "keypad",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
@@ -4435,7 +5761,8 @@
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "combine",
+          "inputMode": "keypad",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4444,7 +5771,8 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "missing",
+          "inputMode": "choice",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4476,6 +5804,7 @@
         {
           "type": "A4",
           "kind": "add",
+          "inputMode": "choice",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4484,11 +5813,12 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "take",
+          "inputMode": "keypad",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
-            "story-add-01"
+            "story-take-01"
           ]
         },
         {
@@ -4501,7 +5831,8 @@
         },
         {
           "type": "A4",
-          "kind": "add",
+          "kind": "combine",
+          "inputMode": "keypad",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4510,7 +5841,8 @@
         },
         {
           "type": "A4",
-          "kind": "combine",
+          "kind": "missing",
+          "inputMode": "choice",
           "max": 100,
           "showSymbols": true,
           "voiceIds": [
@@ -4541,16 +5873,18 @@
       "activities": [
         {
           "type": "A4",
-          "kind": "take",
+          "kind": "add",
+          "inputMode": "choice",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "missing",
+          "kind": "take",
+          "inputMode": "keypad",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
@@ -4567,20 +5901,22 @@
         },
         {
           "type": "A4",
-          "kind": "take",
+          "kind": "combine",
+          "inputMode": "keypad",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "compare",
+          "kind": "missing",
+          "inputMode": "choice",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-cmp-01"
+            "story-add-01"
           ]
         },
         {
@@ -4607,16 +5943,18 @@
       "activities": [
         {
           "type": "A4",
-          "kind": "take",
+          "kind": "add",
+          "inputMode": "choice",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "missing",
+          "kind": "take",
+          "inputMode": "keypad",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
@@ -4633,20 +5971,22 @@
         },
         {
           "type": "A4",
-          "kind": "take",
+          "kind": "combine",
+          "inputMode": "keypad",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "compare",
+          "kind": "missing",
+          "inputMode": "choice",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-cmp-01"
+            "story-add-01"
           ]
         },
         {
@@ -4673,16 +6013,18 @@
       "activities": [
         {
           "type": "A4",
-          "kind": "take",
+          "kind": "add",
+          "inputMode": "choice",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "missing",
+          "kind": "take",
+          "inputMode": "keypad",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
@@ -4699,20 +6041,22 @@
         },
         {
           "type": "A4",
-          "kind": "take",
+          "kind": "combine",
+          "inputMode": "keypad",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "compare",
+          "kind": "missing",
+          "inputMode": "choice",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-cmp-01"
+            "story-add-01"
           ]
         },
         {
@@ -4739,16 +6083,18 @@
       "activities": [
         {
           "type": "A4",
-          "kind": "take",
+          "kind": "add",
+          "inputMode": "choice",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "missing",
+          "kind": "take",
+          "inputMode": "keypad",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
@@ -4765,20 +6111,22 @@
         },
         {
           "type": "A4",
-          "kind": "take",
+          "kind": "combine",
+          "inputMode": "keypad",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-take-01"
+            "story-add-01"
           ]
         },
         {
           "type": "A4",
-          "kind": "compare",
+          "kind": "missing",
+          "inputMode": "choice",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
-            "story-cmp-01"
+            "story-add-01"
           ]
         },
         {
@@ -4806,6 +6154,7 @@
         {
           "type": "A4",
           "kind": "add",
+          "inputMode": "choice",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
@@ -4815,6 +6164,7 @@
         {
           "type": "A4",
           "kind": "take",
+          "inputMode": "keypad",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
@@ -4832,6 +6182,7 @@
         {
           "type": "A4",
           "kind": "combine",
+          "inputMode": "keypad",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
@@ -4841,6 +6192,7 @@
         {
           "type": "A4",
           "kind": "missing",
+          "inputMode": "choice",
           "max": 20,
           "showSymbols": true,
           "voiceIds": [
@@ -5412,7 +6764,6 @@
         "ja": "おまつりひろばの おたのしみ (9)"
       },
       "storyBeat": "mid",
-      "optional": true,
       "activities": [
         {
           "type": "A15",
@@ -5487,7 +6838,8 @@
             "story-plaza-01"
           ]
         }
-      ]
+      ],
+      "optional": true
     },
     {
       "id": "s9-l10",
@@ -5498,7 +6850,6 @@
         "ja": "おまつりひろばの おたのしみ (10)"
       },
       "storyBeat": "close",
-      "optional": true,
       "activities": [
         {
           "type": "A14",
@@ -5573,7 +6924,8 @@
             "story-plaza-01"
           ]
         }
-      ]
+      ],
+      "optional": true
     }
   ]
 }

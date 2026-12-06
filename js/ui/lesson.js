@@ -6,7 +6,7 @@ import { playTotalChime, playWrongBoing, playRewardFanfare } from "../audio/sfx.
 import { renderA1, renderA2, renderA3 } from "./lesson-a123.js";
 import { renderGiveReceive } from "./scene-give-receive.js";
 import { renderCompareScene } from "./scene-compare.js";
-import { renderA5Split, renderA6TenFrame, renderA7Match, renderA9Board, renderA11Ordinal, renderA15Neighbor, renderA16Bond } from "./activities-extra.js";
+import { renderA5Split, renderA6TenFrame, renderA7Match, renderA9Board, renderA11Ordinal, renderA15Neighbor, renderA16Bond, renderA17PickEquation, renderA18PickSign } from "./activities-extra.js";
 import { renderTracing } from "./tracing.js";
 import { renderA12Pattern, renderA13ShapeOrPos, renderA14MeasureTime } from "./activities-plaza.js";
 
@@ -21,7 +21,7 @@ export function startLessonRunner(container, {
   const lastIdx = { vi: -1, ja: -1 };
   let locked = false;
 
-  // Require >1s hold on .choice-card / .sign-card to prevent accidental taps
+  // Require >0.7s hold on .choice-card / .sign-card / .btn-submit-hold to prevent accidental taps
   if (!container.__mzHoldInstalled) {
     container.__mzHoldInstalled = true;
     let holdTimer = null;
@@ -40,7 +40,7 @@ export function startLessonRunner(container, {
     };
 
     container.addEventListener("pointerdown", (e) => {
-      const btn = e.target.closest(".choice-card, .sign-card");
+      const btn = e.target.closest(".choice-card, .sign-card, .btn-submit-hold");
       if (!btn || btn.disabled) return;
       clearHold();
       holdingBtn = btn;
@@ -54,7 +54,7 @@ export function startLessonRunner(container, {
           allowBtn = target;
           target.click();
         }
-      }, 1000);
+      }, 700);
     });
 
     container.addEventListener("pointerup", clearHold);
@@ -62,7 +62,7 @@ export function startLessonRunner(container, {
     container.addEventListener("pointercancel", clearHold);
 
     container.addEventListener("click", (e) => {
-      const btn = e.target.closest(".choice-card, .sign-card");
+      const btn = e.target.closest(".choice-card, .sign-card, .btn-submit-hold");
       if (!btn) return;
       if (e.detail === 0) return; // allow keyboard Enter/Space
       if (allowBtn === btn) {
@@ -203,6 +203,8 @@ export function startLessonRunner(container, {
     else if (act.type === "A14") renderA14MeasureTime(container, { topic: act.topic, lang: getLang(), t, onResult: handleResult, onSpeakText: ctx.onSpeakText });
     else if (act.type === "A15") renderA15Neighbor(container, ctx);
     else if (act.type === "A16") renderA16Bond(container, ctx);
+    else if (act.type === "A17") renderA17PickEquation(container, ctx);
+    else if (act.type === "A18") renderA18PickSign(container, ctx);
     else renderA2(container, ctx);
   };
 

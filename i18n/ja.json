@@ -36,7 +36,22 @@
     "positionPrompt": "{pos}に あるものを さわってね！",
     "measurePrompt": "ブロック なんこぶんかな？",
     "daySeasonPrompt": "ただしい こたえを えらぼう！",
-    "clockPrompt": "とけいは なんじかな？"
+    "clockPrompt": "とけいは なんじかな？",
+    "quickAddPrompt": "ぱっと たしざんしよう！",
+    "quickSubPrompt": "ぱっと ひきざんしよう！",
+    "pickEqPrompt": "{n}に なるのは どれかな？",
+    "pickSignPrompt": "+ と − どっちかな？",
+    "keypadHint": "すうじを えらんで たしかめるを ながおししてね",
+    "equalDone": "おなじ かずに なったね！",
+    "stageSub1": "1から5まで かぞえよう",
+    "stageSub2": "0から10と じゅんばん",
+    "stageSub3": "5までの ＋ と −",
+    "stageSub4": "7までの ＋ と −",
+    "stageSub5": "10までの ＋− と ＞＜＝",
+    "stageSub6": "20・100までと ＞＜＝",
+    "stageSub7": "10までの おうよう",
+    "stageSub8": "おおきい すうじ",
+    "stageSub9": "かたち・ながさ・とけい"
   },
   "hint": {
     "recount": "いっしょに ひとつずつ かぞえてみよう！",
