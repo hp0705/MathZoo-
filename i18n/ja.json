@@ -41,6 +41,7 @@
     "quickSubPrompt": "ぱっと ひきざんしよう！",
     "pickEqPrompt": "{n}に なるのは どれかな？",
     "pickSignPrompt": "+ と − どっちかな？",
+    "pickSignSpeak": "たす か ひく か えらぼう！",
     "keypadHint": "すうじを えらんで たしかめるを ながおししてね",
     "equalDone": "おなじ かずに なったね！",
     "stageSub1": "1から5まで かぞえよう",

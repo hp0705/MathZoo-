@@ -41,6 +41,7 @@
     "quickSubPrompt": "Tính nhanh phép trừ nhé!",
     "pickEqPrompt": "Phép tính nào bằng {n}?",
     "pickSignPrompt": "Chọn dấu + hay − nhé!",
+    "pickSignSpeak": "Chọn dấu cộng hay dấu trừ nhé!",
     "keypadHint": "Chạm số rồi giữ nút Kiểm tra nhé",
     "equalDone": "Hai bên bằng nhau rồi!",
     "stageSub1": "Đếm 1–5",

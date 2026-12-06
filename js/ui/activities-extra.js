@@ -488,5 +488,5 @@ export function renderA18PickSign(container, { stage = 3, activity = {}, max = 5
     row.appendChild(btn);
   });
 
-  if (onSpeakText) onSpeakText(prompt);
+  if (onSpeakText) onSpeakText(t("ui.pickSignSpeak"));
 }

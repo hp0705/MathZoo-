@@ -105,6 +105,10 @@ function collectTexts() {
         .replaceAll("{object}", ch.object[lang]);
     add("vi", replaceVars(ch.intro.vi, "vi", DEFAULT_SETTINGS.nameVi));
     add("ja", replaceVars(ch.intro.ja, "ja", DEFAULT_SETTINGS.nameJa));
+    if (ch.outro) {
+      add("vi", replaceVars(ch.outro.vi, "vi", DEFAULT_SETTINGS.nameVi));
+      add("ja", replaceVars(ch.outro.ja, "ja", DEFAULT_SETTINGS.nameJa));
+    }
     for (const kind of ["mid", "close"]) {
       for (const beat of story.beats[kind] || []) {
         add("vi", replaceVars(beat.vi, "vi", DEFAULT_SETTINGS.nameVi));
@@ -117,25 +121,46 @@ function collectTexts() {
     add("ja", fillName(story.finale.ja, DEFAULT_SETTINGS.nameJa));
   }
 
-  // 6. Phrases without {answer} (default name Mây / マイ)
+  // 6. Phrases (with default name Mây / マイ and wrong3 answer parts 0..20)
   const phrases = readJson("data/phrases.json");
-  for (const list of Object.values(phrases)) {
+  for (const [tier, list] of Object.entries(phrases)) {
     for (const entry of list) {
       if (!String(entry.vi).includes("{answer}")) {
         add("vi", fillName(entry.vi, DEFAULT_SETTINGS.nameVi));
+      } else {
+        for (const seg of splitSentences(fillName(entry.vi, DEFAULT_SETTINGS.nameVi))) {
+          if (!seg.includes("{answer}")) add("vi", seg);
+        }
       }
       if (!String(entry.ja).includes("{answer}")) {
         add("ja", fillName(entry.ja, DEFAULT_SETTINGS.nameJa));
+      } else {
+        for (const seg of splitSentences(fillName(entry.ja, DEFAULT_SETTINGS.nameJa))) {
+          if (!seg.includes("{answer}")) add("ja", seg);
+        }
       }
     }
+  }
+  for (let n = 0; n <= 20; n++) {
+    const wVi = numberToWords(n, "vi");
+    const wJa = numberToWords(n, "ja");
+    add("vi", `Đáp án là ${wVi}.`);
+    add("vi", `Là ${wVi} đó.`);
+    add("ja", `こたえは ${wJa}だよ。`);
+    add("ja", `${wJa}だよ。`);
   }
 
   // 7. Static UI prompts & hints
   const i18n = { vi: readJson("i18n/vi.json"), ja: readJson("i18n/ja.json") };
   for (const lang of ["vi", "ja"]) {
     for (const [k, v] of Object.entries(i18n[lang].ui || {})) {
-      if (k.endsWith("Prompt") && !v.includes("{")) {
+      if ((k.endsWith("Prompt") || k === "pickSignSpeak") && !v.includes("{")) {
         add(lang, v);
+      }
+    }
+    if (i18n[lang].ui?.pickEqPrompt) {
+      for (let n = 0; n <= 12; n++) {
+        add(lang, i18n[lang].ui.pickEqPrompt.replace("{n}", numberToWords(n, lang)));
       }
     }
     if (i18n[lang].ui?.tracePrompt) {
@@ -159,8 +184,12 @@ function collectTexts() {
   for (let n = 1; n <= 10; n++) {
     add("vi", i18n.vi.ui.ordinalPrompt.replace("{ord}", ordinalWords(n, "vi")));
     add("ja", i18n.ja.ui.ordinalPrompt.replace("{ord}", ordinalWords(n, "ja")));
+    const wVi = numberToWords(n, "vi");
+    const wJa = numberToWords(n, "ja");
+    add("vi", `${wVi} bằng ${wVi}! Hai bên bằng nhau rồi!`);
+    add("ja", `${wJa}と ${wJa}は おなじ！おなじ かずに なったね！`);
   }
-  for (let c = 2; c <= 20; c++) {
+  for (let c = 1; c <= 20; c++) {
     const wVi = numberToWords(c, "vi");
     const wJa = numberToWords(c, "ja");
     add("vi", `Số liền trước của số ${wVi} là số nào?`);
@@ -249,10 +278,10 @@ function collectTexts() {
     }
   }
 
-  // 10. Answer confirmation speech (A1, A2, A3, A5, A6, A7) for all 9 chapters
+  // 10. Answer confirmation speech (A1, A2, A3, A4, A6, A7) for all 9 chapters
   for (const ch of story.chapters) {
     const max = ch.stage === 6 || ch.stage === 8 ? 20 : 10;
-    for (let n = 1; n <= max; n++) {
+    for (let n = 0; n <= max; n++) {
       add("vi", `${countWords(n, ch.object.classifier, "vi")} ${ch.object.vi} đó!`);
       add("ja", `${countWords(n, ch.object.counter, "ja")} ${ch.object.ja} ですね！`);
     }
@@ -263,6 +292,20 @@ function collectTexts() {
     for (let b = 0; b <= 10; b++) {
       add("vi", compareSentence(a, b, "vi", "number"));
       add("ja", compareSentence(a, b, "ja", "number"));
+    }
+  }
+
+  // 12. A17/A18 spoken equations within 10
+  for (let a = 1; a <= 9; a++) {
+    for (let b = 1; b <= 10 - a; b++) {
+      add("vi", `${numberToWords(a, "vi")} cộng ${numberToWords(b, "vi")} bằng ${numberToWords(a + b, "vi")}`);
+      add("ja", `${numberToWords(a, "ja")} たす ${numberToWords(b, "ja")} は ${numberToWords(a + b, "ja")}`);
+    }
+  }
+  for (let a = 2; a <= 10; a++) {
+    for (let b = 1; b <= a; b++) {
+      add("vi", `${numberToWords(a, "vi")} trừ ${numberToWords(b, "vi")} bằng ${numberToWords(a - b, "vi")}`);
+      add("ja", `${numberToWords(a, "ja")} ひく ${numberToWords(b, "ja")} は ${numberToWords(a - b, "ja")}`);
     }
   }
 

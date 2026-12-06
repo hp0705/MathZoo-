@@ -23,7 +23,7 @@ function loadManifest() {
     manifestPromise = Promise.resolve(null);
     return manifestPromise;
   }
-  manifestPromise = fetch("assets/audio/manifest.json")
+  manifestPromise = fetch("assets/audio/manifest.json?v=2")
     .then((res) => (res.ok ? res.json() : null))
     .then((data) => {
       if (data && (Array.isArray(data.vi) || Array.isArray(data.ja))) {
@@ -276,7 +276,7 @@ export async function speakSegments(segments) {
       continue;
     }
     const parts = splitSentences(raw);
-    if (parts.length > 1 && sets && parts.every((p) => sets[langCode]?.has(hashTtsKey(langCode, p)))) {
+    if (parts.length > 1 && sets && parts.some((p) => sets[langCode]?.has(hashTtsKey(langCode, p)))) {
       for (const part of parts) {
         expanded.push({ text: part, lang: langCode });
       }
