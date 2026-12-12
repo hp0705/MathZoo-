@@ -89,28 +89,23 @@ function makeActivities(stage, order) {
           ? { type: "A3", max: 5, showSymbols: true, voiceIds: ["story-cmp-01"] }
           : { type: "A4", kind: "add", style: "quick", inputMode: "choice", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "add", style: "story", inputMode: "choice", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
-        { type: "A16", topic: "bond", inputMode: "choice", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
+        { type: "A4", kind: "add", style: "quick", inputMode: "choice", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "combine", style: "quick", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A17", kind: "add", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "add", style: "quick", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
-        { type: "A16", topic: "bond", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
+        { type: "A4", kind: "combine", style: "quick", inputMode: "choice", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "combine", style: "story", inputMode: order % 2 === 0 ? "keypad" : "choice", max: 5, showSymbols: true, review: true, count: 2, voiceIds: ["story-add-01"] }
       ];
     }
     if (order <= 8) {
-      const hasMoreCompare = order >= 7;
       return [
         { type: "A4", kind: "take", style: "quick", inputMode: "choice", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A4", kind: "take", style: "story", inputMode: "choice", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A17", kind: "take", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
-        hasMoreCompare
-          ? { type: "A4", kind: "missing", inputMode: "choice", max: 5, showSymbols: true, voiceIds: ["story-take-01"] }
-          : { type: "A4", kind: "take", style: "story", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
+        { type: "A4", kind: "take", style: "story", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A4", kind: "take", style: "quick", inputMode: "choice", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
-        hasMoreCompare
-          ? { type: "A4", kind: "compare", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-cmp-01"] }
-          : { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
+        { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A4", kind: "take", style: "story", inputMode: order % 2 === 0 ? "keypad" : "choice", max: 5, showSymbols: true, review: true, count: 2, voiceIds: ["story-take-01"] }
       ];
     }
@@ -119,7 +114,7 @@ function makeActivities(stage, order) {
       { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
       { type: "A18", kind: "mixed", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
       { type: "A17", kind: "mixed", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
-      { type: "A16", topic: "bond", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
+      { type: "A4", kind: "combine", style: "quick", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
       { type: "A4", kind: "take", style: "story", inputMode: "choice", max: 5, showSymbols: true, voiceIds: ["story-take-01"] },
       { type: "A4", kind: "add", style: "quick", inputMode: "keypad", max: 5, showSymbols: true, voiceIds: ["story-add-01"] },
       { type: "A18", kind: "mixed", max: 5, showSymbols: true, review: true, count: 2, voiceIds: ["story-add-01"] }
@@ -133,26 +128,23 @@ function makeActivities(stage, order) {
           ? { type: "A3", max: 7, showSymbols: true, voiceIds: ["story-cmp-01"] }
           : { type: "A4", kind: "add", style: "quick", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "add", style: "story", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
-        { type: "A16", topic: "bond", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
+        { type: "A4", kind: "add", style: "quick", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "combine", style: "quick", inputMode: "keypad", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A17", kind: "add", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "add", style: "quick", inputMode: "keypad", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
-        { type: "A16", topic: "bond", inputMode: "keypad", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
+        { type: "A4", kind: "combine", style: "quick", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "combine", style: "story", inputMode: order % 2 === 0 ? "keypad" : "choice", max: 7, minFocus: 6, showSymbols: true, review: true, count: 2, voiceIds: ["story-add-01"] }
       ];
     }
     if (order <= 8) {
-      const hasCompare = order >= 7;
       return [
         { type: "A4", kind: "take", style: "quick", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A4", kind: "take", style: "story", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A17", kind: "take", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
-        { type: "A4", kind: "missing", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
+        { type: "A4", kind: "take", style: "story", inputMode: "keypad", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
+        { type: "A4", kind: "take", style: "quick", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
-        hasCompare
-          ? { type: "A4", kind: "compare", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-cmp-01"] }
-          : { type: "A4", kind: "missing", inputMode: "keypad", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A4", kind: "take", style: "story", inputMode: order % 2 === 0 ? "keypad" : "choice", max: 7, minFocus: 6, showSymbols: true, review: true, count: 2, voiceIds: ["story-take-01"] }
       ];
     }
@@ -161,8 +153,8 @@ function makeActivities(stage, order) {
       { type: "A4", kind: "take", style: "quick", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
       { type: "A18", kind: "mixed", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
       { type: "A17", kind: "mixed", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
-      { type: "A16", topic: "bond", inputMode: "keypad", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
-      { type: "A4", kind: "missing", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
+      { type: "A4", kind: "combine", style: "quick", inputMode: "keypad", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-add-01"] },
+      { type: "A4", kind: "take", style: "quick", inputMode: "choice", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
       { type: "A4", kind: "take", style: "story", inputMode: "keypad", max: 7, minFocus: 6, showSymbols: true, voiceIds: ["story-take-01"] },
       { type: "A18", kind: "mixed", max: 7, minFocus: 6, showSymbols: true, review: true, count: 2, voiceIds: ["story-add-01"] }
     ];
@@ -174,10 +166,10 @@ function makeActivities(stage, order) {
         { type: "A6", max: 10, showSymbols: true, voiceIds: ["story-ten-01"] },
         { type: "A4", kind: "add", style: "quick", inputMode: "choice", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "combine", style: "story", inputMode: "choice", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
-        { type: "A16", topic: "bond", inputMode: "choice", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
+        { type: "A4", kind: "add", style: "quick", inputMode: "choice", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "add", style: "quick", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A17", kind: "add", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
-        { type: "A16", topic: "bond", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
+        { type: "A4", kind: "combine", style: "quick", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A4", kind: "add", style: "story", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, review: true, count: 2, voiceIds: ["story-add-01"] }
       ];
     }
@@ -187,9 +179,9 @@ function makeActivities(stage, order) {
         { type: "A4", kind: "take", style: "story", inputMode: "choice", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A17", kind: "take", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
-        { type: "A4", kind: "missing", inputMode: "choice", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
-        { type: "A4", kind: "compare", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-cmp-01"] },
-        { type: "A4", kind: "missing", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
+        { type: "A4", kind: "take", style: "story", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
+        { type: "A4", kind: "take", style: "quick", inputMode: "choice", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
+        { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A4", kind: "take", style: "story", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, review: true, count: 2, voiceIds: ["story-take-01"] }
       ];
     }
@@ -199,9 +191,9 @@ function makeActivities(stage, order) {
         { type: "A4", kind: "take", style: "quick", inputMode: "choice", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
         { type: "A18", kind: "mixed", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A17", kind: "mixed", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
-        { type: "A16", topic: "bond", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
-        { type: "A4", kind: "missing", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
-        { type: "A4", kind: "compare", inputMode: "choice", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-cmp-01"] },
+        { type: "A4", kind: "combine", style: "quick", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
+        { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-take-01"] },
+        { type: "A4", kind: "add", style: "story", inputMode: "choice", max: 10, minFocus: 8, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A18", kind: "mixed", max: 10, minFocus: 8, showSymbols: true, review: true, count: 2, voiceIds: ["story-add-01"] }
       ];
     }
@@ -286,21 +278,26 @@ function makeActivities(stage, order) {
         { type: "A4", kind: "combine", inputMode: "keypad", max: 10, showSymbols: true, voiceIds: ["story-add-01"] },
         { type: "A10", variant: "c", max: 10, allowEqual: true, eyes: false, showSymbols: true, voiceIds: ["story-cmp-01"] },
         { type: "A4", kind: "compare", inputMode: "choice", max: 10, showSymbols: true, voiceIds: ["story-cmp-01"] },
-        { type: "A4", kind: "missing", inputMode: "keypad", max: 10, showSymbols: true, voiceIds: ["story-add-01"] },
+        { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 10, showSymbols: true, voiceIds: ["story-take-01"] },
         reviewAct
       ];
     }
-    const kinds = ["add", "combine", "take", "compare", "missing"];
+    const kinds = ["add", "combine", "take", "compare"];
     const k = kinds[(order - 1) % kinds.length];
+    const lastAct = order === 8
+      ? { type: "A16", topic: "bond", inputMode: "choice", max: 5, showSymbols: true, review: true, count: 2, voiceIds: ["story-add-01"] }
+      : order === 10
+        ? { type: "A16", topic: "bond", inputMode: "keypad", max: 5, showSymbols: true, review: true, count: 2, voiceIds: ["story-add-01"] }
+        : reviewAct;
     return [
       { type: "A4", kind: k, inputMode: "choice", max: 10, showSymbols: true, voiceIds: ["story-add-01"] },
       { type: "A4", kind: "take", style: "quick", inputMode: "keypad", max: 10, showSymbols: true, voiceIds: ["story-take-01"] },
-      { type: "A16", topic: "bond", inputMode: "keypad", max: 10, showSymbols: true, voiceIds: ["story-add-01"] },
+      { type: "A4", kind: "combine", style: "quick", inputMode: "keypad", max: 10, showSymbols: true, voiceIds: ["story-add-01"] },
       { type: "A17", kind: "mixed", max: 10, showSymbols: true, voiceIds: ["story-add-01"] },
       { type: "A18", kind: "mixed", max: 10, showSymbols: true, voiceIds: ["story-add-01"] },
-      { type: "A4", kind: "missing", inputMode: "choice", max: 10, showSymbols: true, voiceIds: ["story-add-01"] },
+      { type: "A4", kind: "take", style: "story", inputMode: "choice", max: 10, showSymbols: true, voiceIds: ["story-take-01"] },
       { type: "A4", kind: "compare", inputMode: "keypad", max: 10, showSymbols: true, voiceIds: ["story-cmp-01"] },
-      reviewAct
+      lastAct
     ];
   }
 
@@ -311,7 +308,7 @@ function makeActivities(stage, order) {
       { type: "A4", kind: "take", inputMode: "keypad", max: cap, showSymbols: true, voiceIds: ["story-take-01"] },
       { type: "A9", max: cap, showSymbols: true, voiceIds: ["story-board-01"] },
       { type: "A4", kind: "combine", inputMode: "keypad", max: cap, showSymbols: true, voiceIds: ["story-add-01"] },
-      { type: "A4", kind: "missing", inputMode: "choice", max: cap, showSymbols: true, voiceIds: ["story-add-01"] },
+      { type: "A4", kind: "take", inputMode: "choice", max: cap, showSymbols: true, voiceIds: ["story-take-01"] },
       { type: "A2", max: cap, showSymbols: true, review: true, count: 2, voiceIds: ["story-count-01"] }
     ];
   }
@@ -321,12 +318,12 @@ function makeActivities(stage, order) {
     return [
       { type: "A15", topic: "neighbor", max: 10, showSymbols: false, voiceIds: ["story-plaza-01"] },
       { type: "A15", topic: "neighbor", max: 10, showSymbols: false, voiceIds: ["story-plaza-01"] },
-      { type: "A16", topic: "bond", max: 6, showSymbols: false, voiceIds: ["story-plaza-01"] },
-      { type: "A16", topic: "bond", max: 10, showSymbols: false, voiceIds: ["story-plaza-01"] },
       { type: "A15", topic: "neighbor", max: 20, showSymbols: false, voiceIds: ["story-plaza-01"] },
       { type: "A15", topic: "neighbor", max: 20, showSymbols: false, voiceIds: ["story-plaza-01"] },
-      { type: "A16", topic: "bond", max: 10, showSymbols: false, voiceIds: ["story-plaza-01"] },
-      { type: "A16", topic: "bond", max: 10, showSymbols: false, review: true, voiceIds: ["story-plaza-01"] }
+      { type: "A16", topic: "bond", max: 5, showSymbols: false, voiceIds: ["story-plaza-01"] },
+      { type: "A16", topic: "bond", max: 5, showSymbols: false, voiceIds: ["story-plaza-01"] },
+      { type: "A16", topic: "bond", max: 5, showSymbols: false, voiceIds: ["story-plaza-01"] },
+      { type: "A16", topic: "bond", max: 5, showSymbols: false, review: true, voiceIds: ["story-plaza-01"] }
     ];
   }
   if (order === 10) {

@@ -267,8 +267,8 @@ export function renderA15Neighbor(container, { max = 10, lang, onResult, onSpeak
   if (onSpeakText) onSpeakText(promptSpeak);
 }
 
-export function renderA16Bond(container, { stage = 9, activity = {}, max = 10, lang, t, onResult, onSpeakText }) {
-  const cap = Math.max(3, Math.min(10, activity.max || max));
+export function renderA16Bond(container, { stage = 9, activity = {}, max = 5, lang, t, onResult, onSpeakText }) {
+  const cap = Math.max(2, Math.min(5, activity.max || max || 5));
   const seed = (Date.now() & 0xffff) + stage * 19 + (activity.minFocus || 0);
   const prob = generateProblem({
     kind: "missing",
@@ -286,26 +286,30 @@ export function renderA16Bond(container, { stage = 9, activity = {}, max = 10, l
   const ansWord = numberToWords(answer, lang);
 
   const prompt = lang === "ja"
-    ? `${total}は ${partA}と いくつ？`
-    : `${total} gồm ${partA} và mấy?`;
+    ? `${partA}に いくつ たすと ${total}に なる？`
+    : `${partA} cộng mấy bằng ${total}?`;
   const promptSpeak = lang === "ja"
-    ? `${totalWord}は ${partWord}と いくつ？`
-    : `${totalWord} gồm ${partWord} và mấy?`;
+    ? `${partWord}に いくつ たすと ${totalWord}に なる？`
+    : `${partWord} cộng mấy bằng ${totalWord}?`;
 
   container.innerHTML = `
     <div class="lesson-layout">
       <p class="prompt-text">${prompt}</p>
-      <div class="big-numeral" style="font-size:52px">${total} = ${partA} + <span class="answer-slot" id="a16-ans-slot">?</span></div>
+      <div class="big-numeral" style="font-size:52px">${partA} + <span class="answer-slot" id="a16-ans-slot">?</span> = ${total}</div>
       <div class="math-visual-arena">
-        <div class="math-group-box">
+        <div class="math-group-box" style="flex:0 1 auto;min-width:110px;">
           <div class="math-group-items">
             ${Array.from({ length: partA }, () => `<span class="obj-item" style="width:52px;height:52px;cursor:default">${renderObject(stage, 40)}</span>`).join("")}
           </div>
           <div class="math-group-badge">${partA}</div>
         </div>
         <div class="math-op-badge op-add">+</div>
-        <div class="math-group-box" style="border-style:dashed;border-color:var(--accent);background:#F4F0FF;">
+        <div class="math-group-box" style="flex:0 1 auto;min-width:100px;border-style:dashed;border-color:var(--accent);background:#F4F0FF;">
           <span style="font-size:44px;font-weight:900;color:var(--accent)">?</span>
+        </div>
+        <div class="math-op-badge op-eq">=</div>
+        <div class="math-group-box" style="flex:0 1 auto;min-width:96px;background:var(--ok-bg);border-color:var(--receive);">
+          <span style="font-size:44px;font-weight:900;color:var(--ink)">${total}</span>
         </div>
       </div>
       <div id="a16-answer-area"></div>

@@ -50,6 +50,15 @@ export function validateAll(rootDir = process.cwd()) {
         if (s >= 3 && s <= 7 && act.type === "A5") {
           errors.push(`${l.id}: A5 must not be used in stages 3-7`);
         }
+        if (s >= 3 && s <= 8 && act.type === "A4" && act.kind === "missing") {
+          errors.push(`${l.id}: A4:missing must not be used in stages 3-8`);
+        }
+        if (s >= 3 && s <= 6 && act.type === "A16") {
+          errors.push(`${l.id}: A16 must not be used in stages 3-6`);
+        }
+        if (act.type === "A16" && act.max > 5) {
+          errors.push(`${l.id}: A16 max ${act.max} must be <= 5`);
+        }
         if ((s <= 4 || s >= 8) && act.type === "A10") {
           errors.push(`${l.id}: A10 not allowed in stage ${s}`);
         }

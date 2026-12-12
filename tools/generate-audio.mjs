@@ -197,12 +197,12 @@ function collectTexts() {
     add("ja", `${wJa}の ひとつまえの すうじは いくつ？`);
     add("ja", `${wJa}の ひとつあとの すうじは いくつ？`);
   }
-  for (let tot = 2; tot <= 10; tot++) {
+  for (let tot = 2; tot <= 5; tot++) {
     const tVi = numberToWords(tot, "vi");
     const tJa = numberToWords(tot, "ja");
     for (let p = 1; p < tot; p++) {
-      add("vi", `${tVi} gồm ${numberToWords(p, "vi")} và mấy?`);
-      add("ja", `${tJa}は ${numberToWords(p, "ja")}と いくつ？`);
+      add("vi", `${numberToWords(p, "vi")} cộng mấy bằng ${tVi}?`);
+      add("ja", `${numberToWords(p, "ja")}に いくつ たすと ${tJa}に なる？`);
     }
   }
   for (const s of ["hình tròn", "hình vuông", "hình tam giác", "hình chữ nhật", "khối cầu", "khối trụ", "khối vuông", "khối chữ nhật"]) {

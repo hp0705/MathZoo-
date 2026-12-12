@@ -23,7 +23,7 @@ function loadManifest() {
     manifestPromise = Promise.resolve(null);
     return manifestPromise;
   }
-  manifestPromise = fetch("assets/audio/manifest.json?v=2")
+  manifestPromise = fetch("assets/audio/manifest.json?v=3")
     .then((res) => (res.ok ? res.json() : null))
     .then((data) => {
       if (data && (Array.isArray(data.vi) || Array.isArray(data.ja))) {
