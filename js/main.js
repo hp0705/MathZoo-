@@ -170,6 +170,15 @@ async function boot() {
 
   window.addEventListener("pointerdown", unlockAudio, { once: true });
 
+  // Prevent browser long-press text selection, copy callout, and drag on non-input elements
+  for (const evtName of ["selectstart", "contextmenu", "dragstart"]) {
+    document.addEventListener(evtName, (e) => {
+      if (!e.target?.closest?.("input, textarea")) {
+        e.preventDefault();
+      }
+    });
+  }
+
   // Require >1s hold on Back button so kids don't exit mid-lesson by mistake
   let backTimer = null;
   let backStart = 0;
@@ -187,7 +196,9 @@ async function boot() {
     }
     btnBack.classList.remove("is-holding");
   };
-  btnBack.addEventListener("pointerdown", () => {
+  btnBack.addEventListener("pointerdown", (e) => {
+    e.preventDefault();
+    window.getSelection?.()?.removeAllRanges?.();
     backStart = Date.now();
     void btnBack.offsetWidth;
     btnBack.classList.add("is-holding");
@@ -219,7 +230,9 @@ async function boot() {
   let holdTimer = null;
   let holdStart = 0;
   const ring = btnParent.querySelector(".hold-ring");
-  const startHold = () => {
+  const startHold = (e) => {
+    e.preventDefault();
+    window.getSelection?.()?.removeAllRanges?.();
     holdStart = Date.now();
     ring.style.transition = "transform 3s linear";
     ring.style.transform = "scaleX(1)";

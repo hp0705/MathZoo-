@@ -157,8 +157,10 @@ export function renderA3(container, { stage, max, chapter, lang, t, onComplete, 
       }
       el.classList.remove("is-holding");
     };
-    el.addEventListener("pointerdown", () => {
+    el.addEventListener("pointerdown", (e) => {
       if (done || leftCount === rightCount) return;
+      e.preventDefault();
+      window.getSelection?.()?.removeAllRanges?.();
       const isFewer = isLeft ? leftCount < rightCount : rightCount < leftCount;
       if (!isFewer) {
         playWrongBoing();

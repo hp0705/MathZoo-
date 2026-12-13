@@ -42,6 +42,8 @@ export function startLessonRunner(container, {
     container.addEventListener("pointerdown", (e) => {
       const btn = e.target.closest(".choice-card, .sign-card, .btn-submit-hold");
       if (!btn || btn.disabled) return;
+      e.preventDefault();
+      window.getSelection?.()?.removeAllRanges?.();
       clearHold();
       holdingBtn = btn;
       // Force reflow so CSS transition restarts cleanly
